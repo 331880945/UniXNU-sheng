@@ -1,0 +1,10 @@
+name: probe-arm64
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/probe-arm64-2.yml"]
+jobs:
+  probe:
+    runs-on: macos-26
+    steps:
+      - run: echo arm64-runner-ok && sw_vers && xcodebuild -version
